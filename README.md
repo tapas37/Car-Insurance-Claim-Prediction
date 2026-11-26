@@ -54,7 +54,5 @@ The goal is to help insurance companies understand claim patterns, assess potent
 - Explore model interpretability techniques to understand important claim predictors.
 - Develop a simple interface for making predictions.
 
-## Author
 
-**Tapash Parida**
 
